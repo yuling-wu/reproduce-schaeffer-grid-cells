@@ -105,7 +105,7 @@ if __name__ == '__main__':
     parser.add_argument('mode', choices=['train', 'evaluate', 'smoke'])
     parser.add_argument('--device', default='cpu')
     parser.add_argument('--steps', type=int, default=2_000_000)
-    parser.add_argument('--weights', type=Path, default=Path('trained.npz'))
+    parser.add_argument('--weights', type=Path, default=Path('data/weights.npz'))
     parser.add_argument('--output', required=True, type=Path)
     args = parser.parse_args()
     if args.output.suffix != '.npz' or args.steps < 1:
